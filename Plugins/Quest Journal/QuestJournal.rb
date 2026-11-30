@@ -42,6 +42,9 @@ module QuestJournal
   ID_MILLY_OSWORTH         = 14
   ID_MILLYS_HARVEST        = 15
   ID_GRAPE_MANIFEST        = 16
+  # Eagan Peltskinner. Northshire side quest after A Threat Within, same gate as
+  # Brotherhood of Thieves. Collects Poochyena Fang (Bulbapedia's TM material).
+  ID_WOLVES_ACROSS_THE_BORDER = 17
 
   LETTER_QUEST_IDS = [
     ID_SIMPLE_LETTER, ID_CONSECRATED_LETTER, ID_ENCRYPTED_LETTER,
@@ -52,6 +55,7 @@ module QuestJournal
   SKIRMISH_LABORERS_REQUIRED = 8
   BROTHERHOOD_BANDANAS_REQUIRED = 8
   MILLY_HARVEST_REQUIRED = 8
+  POOCHYENA_FANG_REQUIRED = 8
   # Lowest kobold scout NPC: one Lv.1 Pokémon chosen at battle start from this pool.
   KOBOLD_VERMIN_SPECIES_POOL = [
     :RATTATA,
@@ -98,6 +102,13 @@ module QuestJournal
   #      quest_available, question_complete, quest_waiting  -  e.g. Graphics/Pictures/...
   #
   # Optional rewards on pbQuestComplete: completion_party_exp, completion_money, completion_items [[:ITEM, qty], ...]
+  #
+  # Wild collect / encounter boost (QuestWildObjectives.rb, QuestEncounterRules.rb):
+  #   collect_material: { item: :POOCHYENAFANG, count: 8 }
+  #   defeat_wild:      { species: :POOCHYENA, count: 4 }
+  #   area_maps:        [76]
+  #   encounter_boost:  { species: [:POOCHYENA], maps: [76], encounter_types: [:land], chance: 75 }
+  # Omitted boost keys use area_maps, land/tall grass, and a 75% chance.
   #
   #------------------------------------------------------------------------------------------------
 
@@ -504,6 +515,59 @@ module QuestJournal
         QuestJournal.take_quest_item(:GRAPEMANIFEST, 99)
       }
     },
+    ID_WOLVES_ACROSS_THE_BORDER => {
+      name:        proc { _INTL("Wolves Across the Border") },
+      objective:   proc {
+        n = ($bag ? $bag.quantity(:POOCHYENAFANG) : 0)
+        cap = QuestJournal::POOCHYENA_FANG_REQUIRED
+        _INTL("Collect {1} / {2} Poochyena Fang from wild Poochyena.", [n, cap].min, cap)
+      },
+      description: proc {
+        _INTL(
+          "Poochyena have been slipping across the border into Northshire and worrying the livestock. " \
+          "Nasty little things, but their fangs are useful to a skinner.\n" \
+          "Bring me {1} Poochyena Fang. You'll find them in the tall grass around the abbey.",
+          QuestJournal::POOCHYENA_FANG_REQUIRED
+        )
+      },
+      giver:       proc { _INTL("Eagan Peltskinner") },
+      turnin:      proc { _INTL("Eagan Peltskinner") },
+      marshal_offer: proc {
+        _INTL(
+          "Those Poochyena keep crossing into Northshire. Bring me {1} Poochyena Fang from the tall grass.",
+          QuestJournal::POOCHYENA_FANG_REQUIRED
+        )
+      },
+      progress_talk: proc {
+        _INTL("Have you got those fangs yet? The Poochyena are still prowling the grass.")
+      },
+      completion: proc {
+        _INTL(
+          "Ha! That'll do. Northshire's livestock can breathe a little easier, and I've got what I need. " \
+          "Take this for your trouble."
+        )
+      },
+      completion_party_exp: 85,
+      completion_money: 40,
+      completion_items: [[:POTION, 3]],
+      # Bulbapedia's drop is the whole Poochyena line (Poochyena and Mightyena).
+      # This quest boosts only Poochyena, at the default 75%, so the grass roll
+      # is not split with Mightyena.
+      area_maps: [76],
+      collect_material: { item: :POOCHYENAFANG, count: POOCHYENA_FANG_REQUIRED },
+      encounter_boost: {
+        species: [:POOCHYENA],
+        chance: 75
+      },
+      offer_npc_handlers:  [:eagan_peltskinner],
+      turnin_npc_handlers: [:eagan_peltskinner],
+      turn_in_ready?: proc {
+        $bag && $bag.quantity(:POOCHYENAFANG) >= QuestJournal::POOCHYENA_FANG_REQUIRED
+      },
+      on_complete: proc {
+        QuestJournal.take_quest_item(:POOCHYENAFANG, QuestJournal::POOCHYENA_FANG_REQUIRED)
+      }
+    },
     ID_SIMPLE_LETTER => {
       name:        proc { _INTL("Simple Letter") },
       objective:   proc { _INTL("Read the Simple Letter and speak to Llane Beshere in Northshire Abbey.") },
@@ -802,7 +866,7 @@ module QuestJournal
       pbQuestDone?(ID_INVESTIGATE_ECHO_RIDGE)
     when ID_REPORT_TO_GOLDSHIRE
       pbQuestDone?(ID_SKIRMISH_ECHO_RIDGE)
-    when ID_BROTHERHOOD_OF_THIEVES
+    when ID_BROTHERHOOD_OF_THIEVES, ID_WOLVES_ACROSS_THE_BORDER
       pbQuestDone?(ID_MARSHAL_MEET)
     when ID_BOUNTY_GARRICK, ID_MILLY_OSWORTH
       pbQuestDone?(ID_BROTHERHOOD_OF_THIEVES)
