@@ -24,7 +24,7 @@ end
 def load_species_ids(*rels)
   ids = {}
   rels.each do |rel|
-    read(rel).scan(/^\[([A-Z0-9]+)\]/).each { |m| ids[m[0].to_sym] = rel }
+    read(rel).scan(/^\[([A-Za-z0-9]+)\]/).each { |m| ids[m[0].to_sym] = rel }
   end
   ids
 end
@@ -45,6 +45,7 @@ def parse_items(text)
   items
 end
 
+load File.join(ROOT, "Plugins/Quest Journal/PokemonMaterialRules.rb")
 load File.join(ROOT, "Plugins/Quest Journal/PokemonMaterials.rb")
 load File.join(ROOT, "Plugins/Quest Journal/QuestEncounterRules.rb")
 
@@ -57,13 +58,27 @@ wild = read("Plugins/Quest Journal/QuestWildObjectives.rb")
 encounters = read("PBS/encounters.txt")
 tracker = read("ContentTracker/Quests.csv")
 
+materials_src = read("Plugins/Quest Journal/PokemonMaterials.rb")
+items_src = read("PBS/items.txt")
+invented_note = "Invented for this project, not from Scarlet/Violet."
+
 counts = Hash.new(0)
-PokemonMaterials::RECORDS.each do |item_id, name, origin, species|
+PokemonMaterials::RECORDS.each do |item_id, name, origin, species, invented|
+  invented = false if invented.nil?
   counts[origin] += 1
   fail("#{item_id} is not a symbol") unless item_id.is_a?(Symbol)
   fail("#{item_id} has a blank name") if name.to_s.strip.empty?
-  fail("#{item_id} origin #{origin.inspect} is not base, teal_mask, or indigo_disk") unless
-    [:base, :teal_mask, :indigo_disk].include?(origin)
+  allowed_origins = [:base, :teal_mask, :indigo_disk, :invented]
+  fail("#{item_id} origin #{origin.inspect} is not an allowed origin") unless allowed_origins.include?(origin)
+  if invented
+    fail("#{item_id} is invented but origin is #{origin}") unless origin == :invented
+    fail("#{item_id} is missing the invented comment in PokemonMaterials.rb") unless
+      materials_src =~ /# #{Regexp.escape(invented_note)}\n\s+\[:#{item_id},/
+    fail("#{item_id} is missing the invented comment in PBS/items.txt") unless
+      items_src =~ /# #{Regexp.escape(invented_note)}\n\[#{item_id}\]/
+  else
+    fail("#{item_id} is marked invented without the flag") if origin == :invented
+  end
 
   section = items[item_id]
   if section.nil?
@@ -182,8 +197,52 @@ end
 fang = PokemonMaterials::BY_ITEM[:POOCHYENAFANG]
 fail("POOCHYENAFANG is missing from the material map") if fang.nil?
 if fang
-  fail("Poochyena Fang species are #{fang[:species].inspect}") unless fang[:species] == [:POOCHYENA, :MIGHTYENA]
+  fail("Poochyena Fang species are #{fang[:species].inspect}") unless fang[:species].sort == [:MIGHTYENA, :POOCHYENA]
   fail("Poochyena Fang was not filed under the Kitakami / Teal Mask section") unless fang[:origin] == :teal_mask
+end
+
+pbs = PokemonMaterialRules.load_pbs(ROOT)
+families = PokemonMaterialRules.families(ROOT)
+owner = Hash.new { |hash, key| hash[key] = [] }
+PokemonMaterials::RECORDS.each do |item_id, _name, _origin, species, _invented|
+  species.each { |sp| owner[sp] << item_id }
+end
+
+category_counts = Hash.new(0)
+covered = 0
+excluded_present = 0
+pbs[:species].each_key do |sp|
+  category = PokemonMaterialRules.category_for(sp)
+  if category
+    excluded_present += 1
+    category_counts[category] += 1
+    fail("#{sp} is excluded (#{category}) but maps to #{owner[sp].join(', ')}") unless owner[sp].empty?
+  else
+    covered += 1
+    if owner[sp].length != 1
+      fail("#{sp} maps to #{owner[sp].length} materials (#{owner[sp].join(', ')})")
+    end
+  end
+end
+
+families.each do |family|
+  owners = family[:members].flat_map { |sp| owner[sp] }.uniq
+  if owners.length != 1
+    fail("family #{family[:base]} maps to #{owners.inspect}")
+    next
+  end
+  listed = PokemonMaterials::BY_ITEM[owners[0]][:species]
+  next if listed.sort == family[:members].sort
+  fail("#{owners[0]} does not list the full family of #{family[:base]}")
+end
+
+%i[BULBASAUR CHARMANDER SQUIRTLE SPRIGATITO FUECOCO QUAXLY UNOWN KABUTO AERODACTYL].each do |sp|
+  fail("#{sp} should have a material") if owner[sp].length != 1
+end
+%i[TYPENULL SILVALLY MEW NIHILEGO GREATTUSK MEWTWO].each do |sp|
+  next unless pbs[:species][sp]
+  fail("#{sp} should be excluded") unless PokemonMaterialRules.excluded?(sp)
+  fail("#{sp} still has a material") unless owner[sp].empty?
 end
 
 omitted = PokemonMaterials::OMITTED_SPECIES
@@ -195,6 +254,14 @@ if $errors.empty?
   puts "  base game (Paldea Pokédex): #{counts[:base]}"
   puts "  The Teal Mask (Kitakami Pokédex): #{counts[:teal_mask]}"
   puts "  The Indigo Disk (Blueberry Pokédex): #{counts[:indigo_disk]}"
+  puts "  invented for this project: #{counts[:invented]}"
+  puts "  species covered: #{covered}"
+  puts "  species excluded: #{excluded_present}"
+  puts "  species total: #{pbs[:species].length}"
+  PokemonMaterialRules::EXCLUSIONS.each do |category, list|
+    present = list.count { |id| pbs[:species][id] }
+    puts "  exclusion #{category}: #{present} in this game (#{list.length} on the list)"
+  end
   puts "  skipped materials: none"
   if skipped.empty?
     puts "  source species left unmapped: none"

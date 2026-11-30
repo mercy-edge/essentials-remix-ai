@@ -7857,6 +7857,1799 @@ SellPrice = 0
 Flags = KeyItem
 ShowQuantity = true
 Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[BULBASAURLEAF]
+Name = Bulbasaur Leaf
+NamePlural = Bulbasaur Leaves
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[CHARMANDERSOOT]
+Name = Charmander Soot
+NamePlural = Charmander Soot
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[SQUIRTLESHELL]
+Name = Squirtle Shell
+NamePlural = Squirtle Shells
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[CATERPIETHREAD]
+Name = Caterpie Thread
+NamePlural = Caterpie Thread
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[WEEDLETHREAD]
+Name = Weedle Thread
+NamePlural = Weedle Thread
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[PIDGEYFEATHER]
+Name = Pidgey Feather
+NamePlural = Pidgey Feathers
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[RATTATAWHISKER]
+Name = Rattata Whisker
+NamePlural = Rattata Whiskers
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[SPEAROWFEATHER]
+Name = Spearow Feather
+NamePlural = Spearow Feathers
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[NIDORANFTOXIN]
+Name = Nidoran♀ Toxin
+NamePlural = Nidoran♀ Toxin
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[NIDORANMTOXIN]
+Name = Nidoran♂ Toxin
+NamePlural = Nidoran♂ Toxin
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[ZUBATFANG]
+Name = Zubat Fang
+NamePlural = Zubat Fangs
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[PARASSPORES]
+Name = Paras Spores
+NamePlural = Paras Spores
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[ABRATEARS]
+Name = Abra Tears
+NamePlural = Abra Tears
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[MACHOPSWEAT]
+Name = Machop Sweat
+NamePlural = Machop Sweat
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[PONYTAFUR]
+Name = Ponyta Fur
+NamePlural = Ponyta Furs
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[FARFETCHDFEATHER]
+Name = Farfetch'd Feather
+NamePlural = Farfetch'd Feathers
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[ONIXDUST]
+Name = Onix Dust
+NamePlural = Onix Dust
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[KRABBYCLAW]
+Name = Krabby Claw
+NamePlural = Krabby Claws
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[CUBONEDUST]
+Name = Cubone Dust
+NamePlural = Cubone Dust
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[LICKITUNGFUR]
+Name = Lickitung Fur
+NamePlural = Lickitung Furs
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[TANGELALEAF]
+Name = Tangela Leaf
+NamePlural = Tangela Leaves
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[KANGASKHANFUR]
+Name = Kangaskhan Fur
+NamePlural = Kangaskhan Furs
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[GOLDEENSCALES]
+Name = Goldeen Scales
+NamePlural = Goldeen Scales
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[STARYUSCALES]
+Name = Staryu Scales
+NamePlural = Staryu Scales
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[PINSIRCLAW]
+Name = Pinsir Claw
+NamePlural = Pinsir Claws
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[OMANYTESCALES]
+Name = Omanyte Scales
+NamePlural = Omanyte Scales
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[KABUTOSHELL]
+Name = Kabuto Shell
+NamePlural = Kabuto Shells
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[AERODACTYLFEATHER]
+Name = Aerodactyl Feather
+NamePlural = Aerodactyl Feathers
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[CHIKORITALEAF]
+Name = Chikorita Leaf
+NamePlural = Chikorita Leaves
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[CYNDAQUILWHISKER]
+Name = Cyndaquil Whisker
+NamePlural = Cyndaquil Whiskers
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[TOTODILESCALES]
+Name = Totodile Scales
+NamePlural = Totodile Scales
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[LEDYBAFEATHER]
+Name = Ledyba Feather
+NamePlural = Ledyba Feathers
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[TOGEPISHELL]
+Name = Togepi Shell
+NamePlural = Togepi Shells
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[NATUFEATHER]
+Name = Natu Feather
+NamePlural = Natu Feathers
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[UNOWNGLYPH]
+Name = Unown Glyph
+NamePlural = Unown Glyphs
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[SHUCKLETHREAD]
+Name = Shuckle Thread
+NamePlural = Shuckle Thread
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[CORSOLASCALES]
+Name = Corsola Scales
+NamePlural = Corsola Scales
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[REMORAIDSCALES]
+Name = Remoraid Scales
+NamePlural = Remoraid Scales
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[SMOOCHUMCRYSTAL]
+Name = Smoochum Crystal
+NamePlural = Smoochum Crystals
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[MILTANKFUR]
+Name = Miltank Fur
+NamePlural = Miltank Furs
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[TREECKOLEAF]
+Name = Treecko Leaf
+NamePlural = Treecko Leaves
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[TORCHICFEATHER]
+Name = Torchic Feather
+NamePlural = Torchic Feathers
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[MUDKIPSCALES]
+Name = Mudkip Scales
+NamePlural = Mudkip Scales
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[ZIGZAGOONFUR]
+Name = Zigzagoon Fur
+NamePlural = Zigzagoon Furs
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[WURMPLETHREAD]
+Name = Wurmple Thread
+NamePlural = Wurmple Thread
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[TAILLOWFEATHER]
+Name = Taillow Feather
+NamePlural = Taillow Feathers
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[NINCADATHREAD]
+Name = Nincada Thread
+NamePlural = Nincada Thread
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[WHISMURFUR]
+Name = Whismur Fur
+NamePlural = Whismur Furs
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[SKITTYFUR]
+Name = Skitty Fur
+NamePlural = Skitty Furs
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[MAWILESHARD]
+Name = Mawile Shard
+NamePlural = Mawile Shards
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[ARONDUST]
+Name = Aron Dust
+NamePlural = Aron Dust
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[ELECTRIKESPARKS]
+Name = Electrike Sparks
+NamePlural = Electrike Sparks
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[CARVANHASCALES]
+Name = Carvanha Scales
+NamePlural = Carvanha Scales
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[WAILMERSCALES]
+Name = Wailmer Scales
+NamePlural = Wailmer Scales
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[SPINDAFUR]
+Name = Spinda Fur
+NamePlural = Spinda Furs
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[LUNATONEDUST]
+Name = Lunatone Dust
+NamePlural = Lunatone Dust
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[SOLROCKDUST]
+Name = Solrock Dust
+NamePlural = Solrock Dust
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[BALTOYDUST]
+Name = Baltoy Dust
+NamePlural = Baltoy Dust
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[LILEEPLEAF]
+Name = Lileep Leaf
+NamePlural = Lileep Leaves
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[ANORITHTHREAD]
+Name = Anorith Thread
+NamePlural = Anorith Thread
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[CASTFORMFUR]
+Name = Castform Fur
+NamePlural = Castform Furs
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[KECLEONFUR]
+Name = Kecleon Fur
+NamePlural = Kecleon Furs
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[ABSOLFANG]
+Name = Absol Fang
+NamePlural = Absol Fangs
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[WYNAUTTEARS]
+Name = Wynaut Tears
+NamePlural = Wynaut Tears
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[SPHEALSCALES]
+Name = Spheal Scales
+NamePlural = Spheal Scales
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[CLAMPERLSHELL]
+Name = Clamperl Shell
+NamePlural = Clamperl Shells
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[RELICANTHSCALES]
+Name = Relicanth Scales
+NamePlural = Relicanth Scales
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[TURTWIGLEAF]
+Name = Turtwig Leaf
+NamePlural = Turtwig Leaves
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[CHIMCHARSOOT]
+Name = Chimchar Soot
+NamePlural = Chimchar Soot
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[PIPLUPSCALES]
+Name = Piplup Scales
+NamePlural = Piplup Scales
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[BIDOOFWHISKER]
+Name = Bidoof Whisker
+NamePlural = Bidoof Whiskers
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[BUDEWLEAF]
+Name = Budew Leaf
+NamePlural = Budew Leaves
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[BURMYTHREAD]
+Name = Burmy Thread
+NamePlural = Burmy Thread
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[CHERUBILEAF]
+Name = Cherubi Leaf
+NamePlural = Cherubi Leaves
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[BUNEARYWHISKER]
+Name = Buneary Whisker
+NamePlural = Buneary Whiskers
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[GLAMEOWFUR]
+Name = Glameow Fur
+NamePlural = Glameow Furs
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[MIMEJRTEARS]
+Name = Mime Jr. Tears
+NamePlural = Mime Jr. Tears
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[CHATOTFEATHER]
+Name = Chatot Feather
+NamePlural = Chatot Feathers
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[SKORUPICLAW]
+Name = Skorupi Claw
+NamePlural = Skorupi Claws
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[CARNIVINETHREAD]
+Name = Carnivine Thread
+NamePlural = Carnivine Thread
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[MANTYKESCALES]
+Name = Mantyke Scales
+NamePlural = Mantyke Scales
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[SNIVYLEAF]
+Name = Snivy Leaf
+NamePlural = Snivy Leaves
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[TEPIGFUR]
+Name = Tepig Fur
+NamePlural = Tepig Furs
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[OSHAWOTTSCALES]
+Name = Oshawott Scales
+NamePlural = Oshawott Scales
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[PATRATFUR]
+Name = Patrat Fur
+NamePlural = Patrat Furs
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[LILLIPUPFUR]
+Name = Lillipup Fur
+NamePlural = Lillipup Furs
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[PURRLOINFANG]
+Name = Purrloin Fang
+NamePlural = Purrloin Fangs
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[PANSAGELEAF]
+Name = Pansage Leaf
+NamePlural = Pansage Leaves
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[PANSEARSOOT]
+Name = Pansear Soot
+NamePlural = Pansear Soot
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[PANPOURSCALES]
+Name = Panpour Scales
+NamePlural = Panpour Scales
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[MUNNATEARS]
+Name = Munna Tears
+NamePlural = Munna Tears
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[PIDOVEFEATHER]
+Name = Pidove Feather
+NamePlural = Pidove Feathers
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[ROGGENROLADUST]
+Name = Roggenrola Dust
+NamePlural = Roggenrola Dust
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[WOOBATFANG]
+Name = Woobat Fang
+NamePlural = Woobat Fangs
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[AUDINOFUR]
+Name = Audino Fur
+NamePlural = Audino Furs
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[TYMPOLESCALES]
+Name = Tympole Scales
+NamePlural = Tympole Scales
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[THROHSWEAT]
+Name = Throh Sweat
+NamePlural = Throh Sweat
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[SAWKSWEAT]
+Name = Sawk Sweat
+NamePlural = Sawk Sweat
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[VENIPEDETOXIN]
+Name = Venipede Toxin
+NamePlural = Venipede Toxin
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[DARUMAKASOOT]
+Name = Darumaka Soot
+NamePlural = Darumaka Soot
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[MARACTUSLEAF]
+Name = Maractus Leaf
+NamePlural = Maractus Leaves
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[DWEBBLEDUST]
+Name = Dwebble Dust
+NamePlural = Dwebble Dust
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[SIGILYPHFEATHER]
+Name = Sigilyph Feather
+NamePlural = Sigilyph Feathers
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[YAMASKGAS]
+Name = Yamask Gas
+NamePlural = Yamask Gas
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[TIRTOUGASHELL]
+Name = Tirtouga Shell
+NamePlural = Tirtouga Shells
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[ARCHENFEATHER]
+Name = Archen Feather
+NamePlural = Archen Feathers
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[TRUBBISHTOXIN]
+Name = Trubbish Toxin
+NamePlural = Trubbish Toxin
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[VANILLITECRYSTAL]
+Name = Vanillite Crystal
+NamePlural = Vanillite Crystals
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[EMOLGAWHISKER]
+Name = Emolga Whisker
+NamePlural = Emolga Whiskers
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[KARRABLASTSHELL]
+Name = Karrablast Shell
+NamePlural = Karrablast Shells
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[FRILLISHSCALES]
+Name = Frillish Scales
+NamePlural = Frillish Scales
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[FERROSEEDLEAF]
+Name = Ferroseed Leaf
+NamePlural = Ferroseed Leaves
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[KLINKSHARD]
+Name = Klink Shard
+NamePlural = Klink Shards
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[ELGYEMTEARS]
+Name = Elgyem Tears
+NamePlural = Elgyem Tears
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[SHELMETTHREAD]
+Name = Shelmet Thread
+NamePlural = Shelmet Thread
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[STUNFISKSPARKS]
+Name = Stunfisk Sparks
+NamePlural = Stunfisk Sparks
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[DRUDDIGONSCALES]
+Name = Druddigon Scales
+NamePlural = Druddigon Scales
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[BOUFFALANTFUR]
+Name = Bouffalant Fur
+NamePlural = Bouffalant Furs
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[HEATMORSOOT]
+Name = Heatmor Soot
+NamePlural = Heatmor Soot
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[DURANTCLAW]
+Name = Durant Claw
+NamePlural = Durant Claws
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[CHESPINLEAF]
+Name = Chespin Leaf
+NamePlural = Chespin Leaves
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[FENNEKINFUR]
+Name = Fennekin Fur
+NamePlural = Fennekin Furs
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[FROAKIESCALES]
+Name = Froakie Scales
+NamePlural = Froakie Scales
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[BUNNELBYFUR]
+Name = Bunnelby Fur
+NamePlural = Bunnelby Furs
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[PANCHAMSWEAT]
+Name = Pancham Sweat
+NamePlural = Pancham Sweat
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[FURFROUFUR]
+Name = Furfrou Fur
+NamePlural = Furfrou Furs
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[HONEDGEGAS]
+Name = Honedge Gas
+NamePlural = Honedge Gas
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[SPRITZEEPOWDER]
+Name = Spritzee Powder
+NamePlural = Spritzee Powder
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[SWIRLIXPOWDER]
+Name = Swirlix Powder
+NamePlural = Swirlix Powder
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[BINACLESCALES]
+Name = Binacle Scales
+NamePlural = Binacle Scales
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[HELIOPTILESPARKS]
+Name = Helioptile Sparks
+NamePlural = Helioptile Sparks
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[TYRUNTSCALES]
+Name = Tyrunt Scales
+NamePlural = Tyrunt Scales
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[AMAURADUST]
+Name = Amaura Dust
+NamePlural = Amaura Dust
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[PUMPKABOOLEAF]
+Name = Pumpkaboo Leaf
+NamePlural = Pumpkaboo Leaves
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[ROWLETLEAF]
+Name = Rowlet Leaf
+NamePlural = Rowlet Leaves
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[LITTENFUR]
+Name = Litten Fur
+NamePlural = Litten Furs
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[POPPLIOFUR]
+Name = Popplio Fur
+NamePlural = Popplio Furs
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[WISHIWASHISCALES]
+Name = Wishiwashi Scales
+NamePlural = Wishiwashi Scales
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[MORELULLLEAF]
+Name = Morelull Leaf
+NamePlural = Morelull Leaves
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[STUFFULSWEAT]
+Name = Stufful Sweat
+NamePlural = Stufful Sweat
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[WIMPODSCALES]
+Name = Wimpod Scales
+NamePlural = Wimpod Scales
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[PYUKUMUKUSCALES]
+Name = Pyukumuku Scales
+NamePlural = Pyukumuku Scales
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[TURTONATORSHELL]
+Name = Turtonator Shell
+NamePlural = Turtonator Shells
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[TOGEDEMARUSPARKS]
+Name = Togedemaru Sparks
+NamePlural = Togedemaru Sparks
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[DRAMPASCALES]
+Name = Drampa Scales
+NamePlural = Drampa Scales
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[DHELMISELEAF]
+Name = Dhelmise Leaf
+NamePlural = Dhelmise Leaves
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[GROOKEYLEAF]
+Name = Grookey Leaf
+NamePlural = Grookey Leaves
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[SCORBUNNYWHISKER]
+Name = Scorbunny Whisker
+NamePlural = Scorbunny Whiskers
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[SOBBLESCALES]
+Name = Sobble Scales
+NamePlural = Sobble Scales
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[BLIPBUGTHREAD]
+Name = Blipbug Thread
+NamePlural = Blipbug Thread
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[NICKITFUR]
+Name = Nickit Fur
+NamePlural = Nickit Furs
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[GOSSIFLEURLEAF]
+Name = Gossifleur Leaf
+NamePlural = Gossifleur Leaves
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[WOOLOOFUR]
+Name = Wooloo Fur
+NamePlural = Wooloo Furs
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[YAMPERFUR]
+Name = Yamper Fur
+NamePlural = Yamper Furs
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[SIZZLIPEDESOOT]
+Name = Sizzlipede Soot
+NamePlural = Sizzlipede Soot
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[CLOBBOPUSSWEAT]
+Name = Clobbopus Sweat
+NamePlural = Clobbopus Sweat
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[DRACOZOLTSCALES]
+Name = Dracozolt Scales
+NamePlural = Dracozolt Scales
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[ARCTOZOLTSPARKS]
+Name = Arctozolt Sparks
+NamePlural = Arctozolt Sparks
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[DRACOVISHSHELL]
+Name = Dracovish Shell
+NamePlural = Dracovish Shells
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[ARCTOVISHSHELL]
+Name = Arctovish Shell
+NamePlural = Arctovish Shells
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[SPRIGATITOLEAF]
+Name = Sprigatito Leaf
+NamePlural = Sprigatito Leaves
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[FUECOCOSOOT]
+Name = Fuecoco Soot
+NamePlural = Fuecoco Soot
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
+#-------------------------------
+# Invented for this project, not from Scarlet/Violet.
+[QUAXLYFEATHER]
+Name = Quaxly Feather
+NamePlural = Quaxly Feathers
+Pocket = 9
+Price = 0
+SellPrice = 0
+Flags = KeyItem
+ShowQuantity = true
+Description = Material accidentally dropped by a Pokémon. It can be used to make TMs.
 [COINCASE]
 Name = Coin Case
 NamePlural = Coin Cases
