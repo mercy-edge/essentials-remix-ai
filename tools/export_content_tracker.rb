@@ -281,7 +281,15 @@ def quest_rows
      "Kobold Cleanup + Warlock class", "",
      65, "", "",
      "marshal_mcbride", "drusilla_la_salle",
-     "076 beside abbey", "", ""]
+     "076 beside abbey", "", ""],
+    [17, "ID_WOLVES_ACROSS_THE_BORDER", "Wolves Across the Border",
+     "Collect 8 Poochyena Fang from wild Poochyena.",
+     "Eagan Peltskinner", "Eagan Peltskinner",
+     "Complete: A Threat Within", "8",
+     85, 40, "POTION x3",
+     "eagan_peltskinner", "eagan_peltskinner",
+     "076 Northshire Abbey tall grass", "",
+     "75% Poochyena land encounters while fangs are still needed"]
   ]
 end
 

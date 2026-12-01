@@ -28,6 +28,11 @@
 #
 #   NorthshireAbbeyEvents.run(:deputy_willem)
 #
+# Eagan Peltskinner (Wolves Across the Border) is event 276 on map 076 at
+# tile (30, 19), just south of the east exit pad (the vineyard road, y 15–17)
+# and north of Milly's vineyard crates. Script, one line:
+#   NorthshireAbbeyEvents.run(:eagan_peltskinner)
+#
 # Overhead markers: link :deputy_willem etc. from QuestJournal::DEFINITIONS
 # (:offer_npc_handlers / :turnin_npc_handlers). Full “new quest” checklist  - 
 # Plugins/Quest Journal/QuestJournal.rb, comment block above DEFINITIONS.
@@ -144,6 +149,7 @@ module NorthshireAbbeyEvents
     when :harvest_crate   then harvest_crate
     when :milly_osworth   then milly_osworth
     when :brother_neals   then brother_neals
+    when :eagan_peltskinner then eagan_peltskinner
     when :reinforcement_test_trainer then reinforcement_test_trainer
     when :llane_beshere,
          :brother_sammuel,
@@ -577,6 +583,54 @@ module NorthshireAbbeyEvents
     cmd = pbShowCommands(nil, [_INTL("I'll take it."), _INTL("Not right now.")], 2)
     if cmd == 0 && pbQuestAccept(q)
       pbMessage(_INTL("Brother Neals is in the abbey bell tower."))
+    end
+    true
+  end
+
+  # Script: NorthshireAbbeyEvents.run(:eagan_peltskinner)
+  # Map 076 event 276, tile (30, 19), beside the east exit toward the vineyards.
+  def self.eagan_peltskinner
+    q = QuestJournal::ID_WOLVES_ACROSS_THE_BORDER
+    if pbQuestActive?(q)
+      if QuestJournal.turn_in_ready?(q)
+        cmsg = QuestJournal.completion_text(q)
+        pbMessage(cmsg) if cmsg
+        pbQuestComplete(q)
+      else
+        pt = QuestJournal.progress_talk_text(q)
+        pbMessage(pt) if pt
+      end
+      return
+    end
+
+    return if eagan_try_offer_wolves
+
+    if pbQuestDone?(q)
+      pbMessage(_INTL("Those Poochyena will think twice before crossing the border again."))
+    else
+      pbMessage(_INTL("If you're looking for work, speak with Deputy Willem at the abbey first."))
+    end
+  end
+
+  def self.eagan_try_offer_wolves
+    q = QuestJournal::ID_WOLVES_ACROSS_THE_BORDER
+    return false unless QuestJournal.offer_available?(q)
+
+    dbg = pbQuestDebugOfferChoice(q)
+    return false if dbg == :cancel
+    pbBeginQuestOfferIntro(q, dbg)
+    if dbg == :auto_accept
+      if pbQuestAccept(q)
+        pbMessage(_INTL("It's in your quest log. The grass around the abbey is full of them."))
+      end
+      return true
+    end
+    offer = QuestJournal.marshal_offer_text(q)
+    offer ||= QuestJournal.description_text(q)
+    pbMessage(offer) if offer
+    cmd = pbShowCommands(nil, [_INTL("I'll bring the fangs."), _INTL("Not right now.")], 2)
+    if cmd == 0 && pbQuestAccept(q)
+      pbMessage(_INTL("It's in your quest log. The grass around the abbey is full of them."))
     end
     true
   end
